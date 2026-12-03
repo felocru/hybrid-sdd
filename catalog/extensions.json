@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-27T23:32:44Z",
+  "updated_at": "2026-12-03T00:19:30Z",
   "catalog_url": "https://raw.githubusercontent.com/felocru/hybrid-sdd/main/catalog/extensions.json",
   "extensions": {
     "hybrid-sdt": {
       "name": "Hybrid SDT",
       "id": "hybrid-sdt",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Suite de aceptación y setup del subagente tester.",
       "author": "Metodología Híbrida",
       "repository": "https://github.com/felocru/hybrid-sdd",
-      "download_url": "https://github.com/felocru/hybrid-sdd/releases/download/v0.3.0/hybrid-sdt-0.3.0.zip",
-      "sha256": "a9df66eebc6bf936b18a4d548bff7a4220b4b00bbff5b950c6e41d3554e4af4f",
+      "download_url": "https://github.com/felocru/hybrid-sdd/releases/download/v0.3.1/hybrid-sdt-0.3.1.zip",
+      "sha256": "8fad999324d16a61fe039241aebdeca2f1fadb168b5eb20a50acef5774924de9",
       "license": "Internal",
       "requires": {
         "speckit_version": ">=1.2.3"

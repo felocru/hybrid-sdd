@@ -4,8 +4,8 @@ Compone el preset `hybrid-methodology` y la extensión `hybrid-sdt`.
 
 ## Composición
 
-- `hybrid-methodology` v0.3.0: plantillas y addendas de especificación, plan, tareas e implementación.
-- `hybrid-sdt` v0.3.0: comandos de aceptación y setup del subagente `sdt-tester` para OpenCode y Antigravity CLI (`agy`).
+- `hybrid-methodology` v0.3.1: plantillas y addendas de especificación, plan, tareas e implementación.
+- `hybrid-sdt` v0.3.1: comandos de aceptación y setup del subagente `sdt-tester` para OpenCode y Antigravity CLI (`agy`).
 
 ## Instalación
 

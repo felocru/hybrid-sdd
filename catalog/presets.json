@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-27T23:32:44Z",
+  "updated_at": "2026-12-03T00:19:30Z",
   "catalog_url": "https://raw.githubusercontent.com/felocru/hybrid-sdd/main/catalog/presets.json",
   "presets": {
     "hybrid-methodology": {
       "name": "Metodología Híbrida de Desarrollo",
       "id": "hybrid-methodology",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Plantillas y addendas híbridas para especificación, plan y tareas.",
       "author": "Metodología Híbrida",
       "repository": "https://github.com/felocru/hybrid-sdd",
-      "download_url": "https://github.com/felocru/hybrid-sdd/releases/download/v0.3.0/hybrid-methodology-0.3.0.zip",
-      "sha256": "937ac5ed452b554a5d9470ebcb6e0b34d8834ce5c86549b09e62af2284924356",
+      "download_url": "https://github.com/felocru/hybrid-sdd/releases/download/v0.3.1/hybrid-methodology-0.3.1.zip",
+      "sha256": "5541e151cf5fc5b2f96f406ef2d73a48d2a3a65a6634bd716a25e7c4c31f53dd",
       "license": "Internal",
       "requires": {
         "speckit_version": ">=1.2.3"

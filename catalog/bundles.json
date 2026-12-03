@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-27T23:32:44Z",
+  "updated_at": "2026-12-03T00:19:30Z",
   "catalog_url": "https://raw.githubusercontent.com/felocru/hybrid-sdd/main/catalog/bundles.json",
   "bundles": {
     "hybrid-sdd": {
       "name": "Hybrid SDD",
       "id": "hybrid-sdd",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Bundle de la Metodología Híbrida: preset y extensión SDT.",
       "author": "Metodología Híbrida",
       "repository": "https://github.com/felocru/hybrid-sdd",
-      "download_url": "https://github.com/felocru/hybrid-sdd/releases/download/v0.3.0/hybrid-sdd-0.3.0.zip",
-      "sha256": "854f6f9a366a700e6e239a825daa6bdc4112a171a82f058ae7b3f479e9cb0e8e",
+      "download_url": "https://github.com/felocru/hybrid-sdd/releases/download/v0.3.1/hybrid-sdd-0.3.1.zip",
+      "sha256": "dc16b179cfca4edad41e80b6adaf158c7cdeaeab1a0a7d1f966cc796f9be4118",
       "license": "Internal",
       "requires": {
         "speckit_version": ">=1.2.3"

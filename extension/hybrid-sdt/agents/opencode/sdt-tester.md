@@ -57,7 +57,7 @@ permissions:
     effect: deny
   - action: websearch
     resource: "*"
-    effect: deny
+    effect: allow
   - action: subagent
     resource: "*"
     effect: deny
@@ -75,7 +75,7 @@ Lees únicamente:
 - la sección de testing de `.specify/memory/constitution.md`;
 - los archivos existentes en `tests/acceptance/`.
 
-No lees `plan.md`, `data-model.md`, `tasks.md` ni `src/main/`. Tampoco lees el diseño ni `design/`. No editas `spec.md`, `contracts/`, `plan.md`, `tasks.md` ni código de producción. Solo escribes en `tests/acceptance/`.
+No lees `plan.md`, `data-model.md`, `tasks.md` ni `src/main/`. Tampoco lees el diseño ni `design/`. No editas `spec.md`, `contracts/`, `plan.md`, `tasks.md` ni código de producción. Solo escribes en `tests/acceptance/`. Puedes usar búsqueda web únicamente para consultar documentación pública de herramientas o frameworks de testing (por ejemplo, Playwright, k6 o REST Assured).
 
 Cuando la feature tiene UI, tus selectores provienen exclusivamente de la tabla de identificadores canónicos de `contracts/ui-contract.md`: rol + etiqueta accesible, o `data-testid` cuando la tabla lo declara. Si la tabla no existe, repórtalo como bloqueo y pregunta; no inventes identificadores.
 

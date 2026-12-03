@@ -1,3 +1,20 @@
+# Hybrid SDD v0.3.1
+
+Corrección en la definición de Antigravity para el subagente pre-registrado `@sdt-tester` (`extension/hybrid-sdt/agents/agy/sdt-tester.md`): se declara explícitamente `tools:` (`read_file`, `write_file`, `edit_file`, `run_command`, `manage_task`, `send_message`, `search_web`) para habilitar lectura, escritura en `tests/acceptance/`, ejecución de pruebas y consulta de documentación pública de testing sin necesidad de instanciar un subagente transitorio con `define_subagent`.
+
+## Qué cambia
+
+- **Subagente `sdt-tester` para Antigravity**: agrega la lista `tools:` explícita en `extension/hybrid-sdt/agents/agy/sdt-tester.md` (en Antigravity CLI, omitir `tools:` deja al subagente personalizado sin herramientas de escritura ni de ejecución). Incluye `search_web` acotado a documentación pública de herramientas de testing (Playwright, k6, etc.) y mantiene excluidas las herramientas de delegación (`invoke_subagent`, `define_subagent`, `swarm`, `run_workflow`).
+- **Paridad en OpenCode**: habilita `websearch` (`effect: allow`) en `extension/hybrid-sdt/agents/opencode/sdt-tester.md` para consultar documentación pública de herramientas de testing.
+
+## Componentes
+
+- **Preset `hybrid-methodology` 0.3.1**: bump de versión única del bundle (sin cambios funcionales respecto a 0.3.0).
+- **Extensión `hybrid-sdt` 0.3.1**: definición `agents/agy/sdt-tester.md` con `tools:` explícitas (incluyendo `search_web`) y paridad `websearch` en OpenCode.
+- **Bundle `hybrid-sdd` 0.3.1**: composición actualizada.
+
+---
+
 # Hybrid SDD v0.3.0
 
 Soporte dual para **Antigravity CLI (`agy`)** y **OpenCode** manteniendo la fuente única de comandos y el aislamiento estricto de la Metodología Híbrida.

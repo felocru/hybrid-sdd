@@ -4,9 +4,9 @@ Adaptación de **GitHub Spec Kit** a la **Metodología Híbrida de Desarrollo** 
 
 Incluye:
 
-- **Preset `hybrid-methodology` v0.3.0**: plantillas y addendas para `spec.md`, `plan.md`, `tasks.md`, `data-model.md` y `ui-contract.md`.
-- **Extensión `hybrid-sdt` v0.3.0**: comando de aceptación en contexto aislado y setup del subagente `sdt-tester` para OpenCode y Antigravity.
-- **Bundle `hybrid-sdd` v0.3.0**: composición del preset y la extensión.
+- **Preset `hybrid-methodology` v0.3.1**: plantillas y addendas para `spec.md`, `plan.md`, `tasks.md`, `data-model.md` y `ui-contract.md`.
+- **Extensión `hybrid-sdt` v0.3.1**: comando de aceptación en contexto aislado y setup del subagente `sdt-tester` para OpenCode y Antigravity.
+- **Bundle `hybrid-sdd` v0.3.1**: composición del preset y la extensión.
 
 ## Requisitos previos
 
@@ -121,9 +121,9 @@ La constitución es normativa. `AGENTS.md` es operativo y no debe contradecirla.
 │   └── hybrid-sdt/
 ├── bundle/
 ├── dist/
-│   ├── hybrid-methodology-0.3.0.zip
-│   ├── hybrid-sdt-0.3.0.zip
-│   ├── hybrid-sdd-0.3.0.zip
+│   ├── hybrid-methodology-0.3.1.zip
+│   ├── hybrid-sdt-0.3.1.zip
+│   ├── hybrid-sdd-0.3.1.zip
 │   └── SHA256SUMS
 ├── scripts/
 │   ├── build_release.py
@@ -136,14 +136,14 @@ La constitución es normativa. `AGENTS.md` es operativo y no debe contradecirla.
 
 ```bash
 python3 scripts/build_release.py
-python3 scripts/build_release.py --repo felocru/hybrid-sdd --tag v0.3.0
+python3 scripts/build_release.py --repo felocru/hybrid-sdd --tag v0.3.1
 ```
 
 El primer comando genera los zips. El segundo genera los catálogos y `RELEASE.md`.
 
 ## Estado
 
-- Preset, extensión y bundle en `v0.3.0`: soporte dual **OpenCode + Antigravity CLI (`agy`)**, con subagente `sdt-tester` por arnés y delegación aislada compatible con `Orchestrator (Neon)` + `Hydrogen`.
+- Preset, extensión y bundle en `v0.3.1`: soporte dual **OpenCode + Antigravity CLI (`agy`)**, con subagente `sdt-tester` por arnés y delegación aislada compatible con `Orchestrator (Neon)` + `Hydrogen`.
 - Validación Mermaid local con `mmdc` 12+.
 - La validación semántica de las especificaciones se hace con subagentes independientes.
 - El workflow `hybrid-sdd` es la siguiente fase.
